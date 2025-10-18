@@ -1,0 +1,512 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Club Matched - Luxury Matchmaking Event</title>
+<script src="https://cdn.tailwindcss.com/3.4.16"></script>
+<script>tailwind.config={theme:{extend:{colors:{primary:'#D4A574',secondary:'#2D4A3A'},borderRadius:{'none':'0px','sm':'4px',DEFAULT:'8px','md':'12px','lg':'16px','xl':'20px','2xl':'24px','3xl':'32px','full':'9999px','button':'8px'}}}}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/4.6.0/remixicon.min.css" rel="stylesheet">
+<style>
+:where([class^="ri-"])::before {
+content: "\f3c2";
+}
+</style>
+</head>
+<body class="bg-white">
+<div class="relative min-h-screen">
+<div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://static.readdy.ai/image/c4efef924b1070563230117a15ff533a/b8463b455b429167ec296777b5050bcb.png');">
+<div class="absolute inset-0 bg-black bg-opacity-20"></div>
+</div>
+<nav class="relative z-10 flex items-center justify-between px-8 py-6">
+<div class="flex items-center space-x-12">
+<div class="text-primary text-2xl font-['Pacifico']">logo</div>
+<div class="hidden md:flex space-x-8">
+<a href="#" class="text-white hover:text-primary transition-colors text-sm font-medium tracking-wide">BENEFITS</a>
+<a href="#" class="text-white hover:text-primary transition-colors text-sm font-medium tracking-wide">STORY</a>
+<a href="#" class="text-white hover:text-primary transition-colors text-sm font-medium tracking-wide">CONTENT</a>
+<a href="#" class="text-white hover:text-primary transition-colors text-sm font-medium tracking-wide">CONSULTATION</a>
+<a href="#" class="text-white hover:text-primary transition-colors text-sm font-medium tracking-wide">CONTACT</a>
+</div>
+</div>
+<button class="bg-primary text-white px-6 py-2 !rounded-button hover:bg-opacity-90 transition-colors text-sm font-medium whitespace-nowrap">
+Log in
+</button>
+</nav>
+<div class="relative z-10 flex flex-col items-center justify-center min-h-screen text-center px-8">
+<div class="text-primary text-6xl font-['Pacifico'] mb-8 tracking-wider">CLUB MATCHED</div>
+<h1 class="text-white text-4xl md:text-5xl font-bold mb-4 max-w-4xl leading-tight">
+EMBRACING LUXURY MATCHMAKING:
+</h1>
+<h2 class="text-white text-3xl md:text-4xl font-light mb-12 max-w-4xl leading-relaxed">
+CURATING YOUR LIFESTYLE ONE DATE AT A TIME.
+</h2>
+<button class="bg-secondary text-white px-12 py-4 !rounded-button hover:bg-opacity-90 transition-colors text-lg font-medium whitespace-nowrap">
+JOIN THE CLUB
+</button>
+</div>
+</div>
+<section class="py-20 px-8 bg-white">
+<div class="max-w-6xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-6">Exclusive Matchmaking Soirée</h2>
+<p class="text-xl text-gray-600 max-w-3xl mx-auto">Join us for an intimate evening of luxury connections, curated experiences, and the art of sophisticated matchmaking.</p>
+</div>
+<div class="mb-16">
+<img src="https://static.readdy.ai/image/c4efef924b1070563230117a15ff533a/0d55ddcdc9b860c38cc0855ea5718841.png" alt="Luxury matchmaking event benefits" class="w-full h-96 object-cover object-top rounded-2xl">
+</div>
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div class="space-y-8">
+<div class="flex items-start space-x-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary bg-opacity-10 rounded-full">
+<i class="ri-calendar-line text-primary text-xl"></i>
+</div>
+<div>
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Date & Time</h3>
+<p class="text-gray-600">Saturday, November 15th, 2025<br>7:00 PM - 11:00 PM</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary bg-opacity-10 rounded-full">
+<i class="ri-map-pin-line text-primary text-xl"></i>
+</div>
+<div>
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Venue</h3>
+<p class="text-gray-600">The Ritz-Carlton Penthouse<br>1 Central Park South, New York</p>
+</div>
+</div>
+<div class="flex items-start space-x-4">
+<div class="w-12 h-12 flex items-center justify-center bg-primary bg-opacity-10 rounded-full">
+<i class="ri-shirt-line text-primary text-xl"></i>
+</div>
+<div>
+<h3 class="text-xl font-semibold text-gray-900 mb-2">Dress Code</h3>
+<p class="text-gray-600">Black Tie Optional<br>Elegant cocktail attire</p>
+</div>
+</div>
+</div>
+<div class="bg-gray-50 p-8 rounded-2xl">
+<h3 class="text-2xl font-bold text-gray-900 mb-6">Evening Agenda</h3>
+<div class="space-y-4">
+<div class="flex justify-between items-center py-3 border-b border-gray-200">
+<span class="font-medium text-gray-900">Welcome Reception</span>
+<span class="text-gray-600">7:00 PM</span>
+</div>
+<div class="flex justify-between items-center py-3 border-b border-gray-200">
+<span class="font-medium text-gray-900">Keynote: The Art of Connection</span>
+<span class="text-gray-600">8:00 PM</span>
+</div>
+<div class="flex justify-between items-center py-3 border-b border-gray-200">
+<span class="font-medium text-gray-900">Curated Networking</span>
+<span class="text-gray-600">8:45 PM</span>
+</div>
+<div class="flex justify-between items-center py-3">
+<span class="font-medium text-gray-900">Private Consultations</span>
+<span class="text-gray-600">10:00 PM</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-8 bg-white">
+<div class="max-w-6xl mx-auto">
+<div class="grid md:grid-cols-2 gap-16 items-center">
+<div>
+<img src="https://static.readdy.ai/image/c4efef924b1070563230117a15ff533a/fb51777b7effcae175a0ffdb3fd4b92e.png" alt="Our story - luxury matchmaking expertise" class="w-full h-auto object-cover object-top rounded-2xl">
+</div>
+<div class="space-y-6">
+<h2 class="text-4xl font-bold text-secondary mb-6">OUR STORY</h2>
+<div class="space-y-4">
+<p class="text-lg text-gray-600 leading-relaxed">
+The ultimate club for the modern single seeking luxury matchmaking for a fraction of the cost. With 10+ years of combined experience in dating apps, websites and matchmaking agencies, our passionate team of outside-the-box-thinking dating experts coalesced new age technology with traditional matchmaking in order to bring together Club Matched.
+</p>
+<div class="pt-4">
+<button class="flex items-center space-x-2 text-secondary font-medium hover:text-primary transition-colors">
+<span>Learn More</span>
+<i class="ri-arrow-right-line"></i>
+</button>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t border-gray-200">
+<h3 class="text-2xl font-bold text-secondary mb-4">ENHANCING YOUR LOVE LIFE</h3>
+<p class="text-gray-600 leading-relaxed">
+We believe that finding the right partner shouldn't be left to chance. Our sophisticated approach combines cutting-edge technology with personalized service to create meaningful connections that last.
+</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-8 bg-gray-50">
+<div class="max-w-4xl mx-auto">
+<div class="text-center mb-12">
+<h2 class="text-4xl font-bold text-gray-900 mb-6">Reserve Your Place</h2>
+<p class="text-xl text-gray-600">Secure your invitation to this exclusive gathering of distinguished individuals.</p>
+</div>
+<div class="bg-white p-8 rounded-2xl shadow-lg">
+<form id="rsvpForm" class="space-y-6">
+<div class="grid md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Full Name *</label>
+<input type="text" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Email Address *</label>
+<input type="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm">
+</div>
+</div>
+<div class="grid md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Phone Number *</label>
+<input type="tel" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm">
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Plus One</label>
+<select class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm pr-8">
+<option>Attending Solo</option>
+<option>Bringing a Guest</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Dietary Restrictions</label>
+<textarea rows="3" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Please specify any dietary requirements or allergies"></textarea>
+</div>
+<div class="text-center">
+<button type="submit" class="bg-secondary text-white px-12 py-4 !rounded-button hover:bg-opacity-90 transition-colors text-lg font-medium whitespace-nowrap">
+Confirm RSVP
+</button>
+</div>
+</form>
+</div>
+</div>
+</section>
+<section class="py-20 px-8 bg-white">
+<div class="max-w-6xl mx-auto">
+<div class="text-center mb-16">
+<h2 class="text-4xl font-bold text-gray-900 mb-6">Prestigious Partners</h2>
+<p class="text-xl text-gray-600">Supported by industry leaders who share our commitment to excellence.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 items-center">
+<div class="text-center p-6 border border-gray-200 rounded-xl hover:shadow-lg transition-shadow">
+<div class="w-16 h-16 flex items-center justify-center mx-auto mb-4 bg-gray-100 rounded-full">
+<i class="ri-building-line text-2xl text-gray-600"></i>
+</div>
+<h3 class="font-semibold text-gray-900">Luxury Hotels</h3>
+</div>
+<div class="text-center p-6 border border-gray-200 rounded-xl hover:shadow-lg transition-shadow">
+<div class="w-16 h-16 flex items-center justify-center mx-auto mb-4 bg-gray-100 rounded-full">
+<i class="ri-restaurant-line text-2xl text-gray-600"></i>
+</div>
+<h3 class="font-semibold text-gray-900">Fine Dining</h3>
+</div>
+<div class="text-center p-6 border border-gray-200 rounded-xl hover:shadow-lg transition-shadow">
+<div class="w-16 h-16 flex items-center justify-center mx-auto mb-4 bg-gray-100 rounded-full">
+<i class="ri-plane-line text-2xl text-gray-600"></i>
+</div>
+<h3 class="font-semibold text-gray-900">Private Aviation</h3>
+</div>
+<div class="text-center p-6 border border-gray-200 rounded-xl hover:shadow-lg transition-shadow">
+<div class="w-16 h-16 flex items-center justify-center mx-auto mb-4 bg-gray-100 rounded-full">
+<i class="ri-diamond-line text-2xl text-gray-600"></i>
+</div>
+<h3 class="font-semibold text-gray-900">Luxury Brands</h3>
+</div>
+</div>
+<div class="mt-16 grid md:grid-cols-3 gap-8">
+<div class="text-center">
+<div class="w-20 h-20 mx-auto mb-4 rounded-full overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=professional%20elegant%20woman%20in%20business%20attire%2C%20confident%20smile%2C%20luxury%20office%20background%2C%20high-end%20portrait%20photography%2C%20sophisticated%20businesswoman%2C%20clean%20professional%20headshot&width=200&height=200&seq=testimonial001&orientation=squarish" alt="Sarah Mitchell" class="w-full h-full object-cover object-top">
+</div>
+<blockquote class="text-gray-600 italic mb-4">"Club Matched transformed my approach to relationships. The quality of connections is unparalleled."</blockquote>
+<cite class="font-semibold text-gray-900">Sarah Mitchell, CEO</cite>
+</div>
+<div class="text-center">
+<div class="w-20 h-20 mx-auto mb-4 rounded-full overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=distinguished%20gentleman%20in%20elegant%20suit%2C%20warm%20smile%2C%20luxury%20setting%20background%2C%20professional%20portrait%20photography%2C%20successful%20businessman%2C%20refined%20appearance&width=200&height=200&seq=testimonial002&orientation=squarish" alt="James Wellington" class="w-full h-full object-cover object-top">
+</div>
+<blockquote class="text-gray-600 italic mb-4">"The personalized service and attention to detail exceeded all my expectations."</blockquote>
+<cite class="font-semibold text-gray-900">James Wellington, Entrepreneur</cite>
+</div>
+<div class="text-center">
+<div class="w-20 h-20 mx-auto mb-4 rounded-full overflow-hidden">
+<img src="https://readdy.ai/api/search-image?query=sophisticated%20woman%20with%20elegant%20styling%2C%20genuine%20smile%2C%20upscale%20environment%20background%2C%20professional%20headshot%20photography%2C%20refined%20appearance%2C%20luxury%20lifestyle&width=200&height=200&seq=testimonial003&orientation=squarish" alt="Victoria Chen" class="w-full h-full object-cover object-top">
+</div>
+<blockquote class="text-gray-600 italic mb-4">"Finally, a matchmaking service that understands the nuances of high-caliber relationships."</blockquote>
+<cite class="font-semibold text-gray-900">Victoria Chen, Investment Director</cite>
+</div>
+</div>
+</div>
+</section>
+<section class="py-20 px-8 bg-secondary">
+<div class="max-w-4xl mx-auto text-center">
+<h2 class="text-4xl font-bold text-white mb-6">Ready to Begin Your Journey?</h2>
+<p class="text-xl text-white text-opacity-90 mb-12 max-w-2xl mx-auto">Take the first step towards finding your perfect match with our exclusive membership application.</p>
+<button id="applyNowBtn" class="bg-primary text-white px-12 py-4 !rounded-button hover:bg-opacity-90 transition-colors text-lg font-medium whitespace-nowrap">
+Apply Now
+</button>
+</div>
+</section>
+<footer class="bg-gray-900 text-white py-16 px-8">
+<div class="max-w-6xl mx-auto">
+<div class="grid md:grid-cols-4 gap-8">
+<div>
+<div class="text-primary text-2xl font-['Pacifico'] mb-4">logo</div>
+<p class="text-gray-400 text-sm">Curating exceptional connections for discerning individuals worldwide.</p>
+</div>
+<div>
+<h3 class="font-semibold mb-4">Services</h3>
+<ul class="space-y-2 text-sm text-gray-400">
+<li><a href="#" class="hover:text-white transition-colors">Personal Matchmaking</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Lifestyle Curation</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Relationship Coaching</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Exclusive Events</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold mb-4">Company</h3>
+<ul class="space-y-2 text-sm text-gray-400">
+<li><a href="#" class="hover:text-white transition-colors">About Us</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Our Story</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Success Stories</a></li>
+<li><a href="#" class="hover:text-white transition-colors">Contact</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-semibold mb-4">Connect</h3>
+<div class="flex space-x-4 mb-4">
+<a href="#" class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors">
+<i class="ri-instagram-line text-sm"></i>
+</a>
+<a href="#" class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors">
+<i class="ri-linkedin-line text-sm"></i>
+</a>
+<a href="#" class="w-8 h-8 flex items-center justify-center bg-gray-800 rounded-full hover:bg-primary transition-colors">
+<i class="ri-facebook-line text-sm"></i>
+</a>
+</div>
+<p class="text-gray-400 text-sm">hello@clubmatched.com<br>+1 (555) 123-4567</p>
+</div>
+</div>
+<div class="border-t border-gray-800 mt-12 pt-8 text-center text-sm text-gray-400">
+<p>&copy; 2025 Club Matched. All rights reserved. Privacy Policy | Terms of Service</p>
+</div>
+</div>
+</footer>
+<div id="applicationModal" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+<div class="flex items-center justify-center min-h-screen p-4">
+<div class="bg-white rounded-2xl max-w-2xl w-full max-h-screen overflow-y-auto">
+<div class="p-8">
+<div class="flex justify-between items-center mb-8">
+<h2 class="text-3xl font-bold text-gray-900">Membership Application</h2>
+<button id="closeModal" class="w-8 h-8 flex items-center justify-center text-gray-400 hover:text-gray-600">
+<i class="ri-close-line text-xl"></i>
+</button>
+</div>
+<form id="applicationForm" class="space-y-6">
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">What is your primary goal in joining Club Matched?</label>
+<div class="space-y-2">
+<label class="flex items-center">
+<input type="radio" name="goal" value="serious-relationship" class="sr-only">
+<div class="w-4 h-4 border-2 border-gray-300 rounded-full mr-3 flex items-center justify-center">
+<div class="w-2 h-2 bg-primary rounded-full hidden"></div>
+</div>
+<span class="text-sm">Finding a serious, long-term relationship</span>
+</label>
+<label class="flex items-center">
+<input type="radio" name="goal" value="companionship" class="sr-only">
+<div class="w-4 h-4 border-2 border-gray-300 rounded-full mr-3 flex items-center justify-center">
+<div class="w-2 h-2 bg-primary rounded-full hidden"></div>
+</div>
+<span class="text-sm">Seeking sophisticated companionship</span>
+</label>
+<label class="flex items-center">
+<input type="radio" name="goal" value="networking" class="sr-only">
+<div class="w-4 h-4 border-2 border-gray-300 rounded-full mr-3 flex items-center justify-center">
+<div class="w-2 h-2 bg-primary rounded-full hidden"></div>
+</div>
+<span class="text-sm">Expanding my social and professional network</span>
+</label>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">What is your age range?</label>
+<select name="ageRange" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm pr-8">
+<option value="">Select age range</option>
+<option value="25-35">25-35</option>
+<option value="36-45">36-45</option>
+<option value="46-55">46-55</option>
+<option value="56+">56+</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">What is your annual income range?</label>
+<select name="income" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm pr-8">
+<option value="">Select income range</option>
+<option value="250k-500k">$250K - $500K</option>
+<option value="500k-1m">$500K - $1M</option>
+<option value="1m-5m">$1M - $5M</option>
+<option value="5m+">$5M+</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Which lifestyle interests resonate with you? (Select all that apply)</label>
+<div class="space-y-2">
+<label class="flex items-center">
+<input type="checkbox" name="interests" value="travel" class="sr-only">
+<div class="w-4 h-4 border-2 border-gray-300 rounded mr-3 flex items-center justify-center">
+<i class="ri-check-line text-xs text-white hidden"></i>
+</div>
+<span class="text-sm">Luxury travel and experiences</span>
+</label>
+<label class="flex items-center">
+<input type="checkbox" name="interests" value="arts" class="sr-only">
+<div class="w-4 h-4 border-2 border-gray-300 rounded mr-3 flex items-center justify-center">
+<i class="ri-check-line text-xs text-white hidden"></i>
+</div>
+<span class="text-sm">Arts and culture</span>
+</label>
+<label class="flex items-center">
+<input type="checkbox" name="interests" value="wellness" class="sr-only">
+<div class="w-4 h-4 border-2 border-gray-300 rounded mr-3 flex items-center justify-center">
+<i class="ri-check-line text-xs text-white hidden"></i>
+</div>
+<span class="text-sm">Wellness and fitness</span>
+</label>
+<label class="flex items-center">
+<input type="checkbox" name="interests" value="business" class="sr-only">
+<div class="w-4 h-4 border-2 border-gray-300 rounded mr-3 flex items-center justify-center">
+<i class="ri-check-line text-xs text-white hidden"></i>
+</div>
+<span class="text-sm">Business and entrepreneurship</span>
+</label>
+</div>
+</div>
+<div>
+<label class="block text-sm font-medium text-gray-700 mb-2">Tell us about your ideal partner</label>
+<textarea name="idealPartner" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent text-sm" placeholder="Describe the qualities and characteristics you value most in a partner..."></textarea>
+</div>
+<div class="text-center pt-4">
+<button type="submit" class="bg-secondary text-white px-12 py-4 !rounded-button hover:bg-opacity-90 transition-colors text-lg font-medium whitespace-nowrap">
+Submit Application
+</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+<script id="rsvp-functionality">
+document.addEventListener('DOMContentLoaded', function() {
+const rsvpForm = document.getElementById('rsvpForm');
+rsvpForm.addEventListener('submit', function(e) {
+e.preventDefault();
+const formData = new FormData(rsvpForm);
+const rsvpData = {
+name: formData.get('name'),
+email: formData.get('email'),
+phone: formData.get('phone'),
+plusOne: formData.get('plusOne'),
+dietary: formData.get('dietary'),
+timestamp: new Date().toISOString()
+};
+alert('Thank you for your RSVP! A confirmation email has been sent to your inbox.');
+rsvpForm.reset();
+});
+});
+</script>
+<script id="modal-functionality">
+document.addEventListener('DOMContentLoaded', function() {
+const applyNowBtn = document.getElementById('applyNowBtn');
+const modal = document.getElementById('applicationModal');
+const closeModal = document.getElementById('closeModal');
+const applicationForm = document.getElementById('applicationForm');
+applyNowBtn.addEventListener('click', function() {
+modal.classList.remove('hidden');
+document.body.style.overflow = 'hidden';
+});
+closeModal.addEventListener('click', function() {
+modal.classList.add('hidden');
+document.body.style.overflow = 'auto';
+});
+modal.addEventListener('click', function(e) {
+if (e.target === modal) {
+modal.classList.add('hidden');
+document.body.style.overflow = 'auto';
+}
+});
+applicationForm.addEventListener('submit', function(e) {
+e.preventDefault();
+const formData = new FormData(applicationForm);
+const applicationData = {
+goal: formData.get('goal'),
+ageRange: formData.get('ageRange'),
+income: formData.get('income'),
+interests: formData.getAll('interests'),
+idealPartner: formData.get('idealPartner'),
+timestamp: new Date().toISOString()
+};
+alert('Thank you for your application! Our team will review your submission and contact you within 48 hours.');
+modal.classList.add('hidden');
+document.body.style.overflow = 'auto';
+applicationForm.reset();
+});
+});
+</script>
+<script id="form-controls">
+document.addEventListener('DOMContentLoaded', function() {
+const radioButtons = document.querySelectorAll('input[type="radio"]');
+const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+radioButtons.forEach(radio => {
+radio.addEventListener('change', function() {
+const name = this.name;
+document.querySelectorAll(`input[name="${name}"]`).forEach(r => {
+const indicator = r.parentElement.querySelector('.w-2');
+indicator.classList.add('hidden');
+});
+if (this.checked) {
+const indicator = this.parentElement.querySelector('.w-2');
+indicator.classList.remove('hidden');
+}
+});
+});
+checkboxes.forEach(checkbox => {
+checkbox.addEventListener('change', function() {
+const indicator = this.parentElement.querySelector('i');
+const container = this.parentElement.querySelector('.w-4');
+if (this.checked) {
+container.classList.add('bg-primary', 'border-primary');
+container.classList.remove('border-gray-300');
+indicator.classList.remove('hidden');
+} else {
+container.classList.remove('bg-primary', 'border-primary');
+container.classList.add('border-gray-300');
+indicator.classList.add('hidden');
+}
+});
+});
+});
+</script>
+<script>
+    !function (t, e) { var o, n, p, r; e.__SV || (window.posthog = e, e._i = [], e.init = function (i, s, a) { function g(t, e) { var o = e.split("."); 2 == o.length && (t = t[o[0]], e = o[1]), t[e] = function () { t.push([e].concat(Array.prototype.slice.call(arguments, 0))) } } (p = t.createElement("script")).type = "text/javascript", p.crossOrigin = "anonymous", p.async = !0, p.src = s.api_host.replace(".i.posthog.com", "-assets.i.posthog.com") + "/static/array.js", (r = t.getElementsByTagName("script")[0]).parentNode.insertBefore(p, r); var u = e; for (void 0 !== a ? u = e[a] = [] : a = "posthog", u.people = u.people || [], u.toString = function (t) { var e = "posthog"; return "posthog" !== a && (e += "." + a), t || (e += " (stub)"), e }, u.people.toString = function () { return u.toString(1) + ".people (stub)" }, o = "init capture register register_once register_for_session unregister unregister_for_session getFeatureFlag getFeatureFlagPayload isFeatureEnabled reloadFeatureFlags updateEarlyAccessFeatureEnrollment getEarlyAccessFeatures on onFeatureFlags onSessionId getSurveys getActiveMatchingSurveys renderSurvey canRenderSurvey getNextSurveyStep identify setPersonProperties group resetGroups setPersonPropertiesForFlags resetPersonPropertiesForFlags setGroupPropertiesForFlags resetGroupPropertiesForFlags reset get_distinct_id getGroups get_session_id get_session_replay_url alias set_config startSessionRecording stopSessionRecording sessionRecordingStarted captureException loadToolbar get_property getSessionProperty createPersonProfile opt_in_capturing opt_out_capturing has_opted_in_capturing has_opted_out_capturing clear_opt_in_out_capturing debug".split(" "), n = 0; n < o.length; n++)g(u, o[n]); e._i.push([i, s, a]) }, e.__SV = 1) }(document, window.posthog || []);
+    posthog.init('phc_t9tkQZJiyi2ps9zUYm8TDsL6qXo4YmZx0Ot5rBlAlEd', {
+        api_host: 'https://us.i.posthog.com',
+        autocapture: false,
+        capture_pageview: false,
+        capture_pageleave: false,
+        capture_performance: {
+            web_vitals: false,
+        },
+        rageclick: false,
+    })
+    window.shareKey = 'oxFrvt65sZ9LwGJyWFjuTQ';
+    window.host = 
+</script>
+</body>
+</html>
